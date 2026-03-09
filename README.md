@@ -1,5 +1,9 @@
 # Denon AVR Dashboard — Home Assistant Integration
 
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE) [![HACS: Custom](https://img.shields.io/badge/HACS-Custom-orange.svg)](https://hacs.xyz)
+
+> **Disclaimer:** This is an unofficial, community-developed project. Not affiliated with or endorsed by Denon, Marantz, Sound United/Masimo, or the Home Assistant project.
+
 A custom Home Assistant integration for controlling Denon AVR receivers through the [Denon Dashboard](https://github.com/OxygenLack/denon-dashboard) API. Creates `media_player` entities for Main Zone and Zone 2 with full control.
 
 
