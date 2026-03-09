@@ -1,0 +1,16 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Denon AVR Dashboard",
+        "description": "Connect to your Denon AVR via the Dashboard API.",
+        "data": {
+          "api_url": "Dashboard URL"
+        }
+      }
+    },
+    "error": {
+      "cannot_connect": "Cannot connect to Dashboard API"
+    }
+  }
+}

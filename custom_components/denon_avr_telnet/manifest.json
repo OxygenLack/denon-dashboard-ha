@@ -1,0 +1,10 @@
+{
+  "domain": "denon_avr_telnet",
+  "name": "Denon AVR Dashboard",
+  "codeowners": ["@OxygenLack"],
+  "config_flow": true,
+  "documentation": "https://github.com/OxygenLack/denon-dashboard-ha",
+  "iot_class": "local_polling",
+  "issue_tracker": "https://github.com/OxygenLack/denon-dashboard-ha/issues",
+  "version": "1.0.0"
+}
